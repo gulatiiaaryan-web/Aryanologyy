@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aryan — AI Student | Tech Explorer | Profile</title>
+  <meta name="description" content="Aryan is a 24-year-old AI student and tech explorer who explains complex ideas in simple, clear language. Interests: AI, coding, math, logical puzzles." />
+  <link rel="canonical" href="https://YOUR-DOMAIN-HERE/" />  <!-- Open Graph -->  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aryan — AI Student | Tech Explorer" />
+  <meta property="og:description" content="24-year-old AI student focused on learning, building, and simplifying tech." />
+  <meta property="og:url" content="https://YOUR-DOMAIN-HERE/" />
+  <meta property="og:image" content="https://YOUR-DOMAIN-HERE/og-image.jpg" />  <!-- Twitter Card -->  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aryan — AI Student | Tech Explorer" />
+  <meta name="twitter:description" content="24-year-old AI student focused on learning, building, and simplifying tech." />
+  <meta name="twitter:image" content="https://YOUR-DOMAIN-HERE/og-image.jpg" />  <!-- Favicon (optional) -->  <link rel="icon" href="/favicon.ico" />  <style>
+    :root {
+      --bg: #0b0f1a;
+      --card: #111728;
+      --text: #e8eefc;
+      --muted: #9fb0d6;
+      --accent: #6aa8ff;
+      --accent-2: #8ef5c6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 80% -10%, rgba(106,168,255,0.25), transparent 60%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 80px; }
+    header { display: grid; grid-template-columns: 96px 1fr; gap: 18px; align-items: center; }
+    .avatar {
+      width: 96px; height: 96px; border-radius: 24px; background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid; place-items: center; font-weight: 700; font-size: 36px; color: #081018;
+      box-shadow: 0 12px 40px rgba(0,0,0,.35);
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: 0.2px; }
+    .sub { color: var(--muted); margin: 0; }
+    .chip {
+      display: inline-block; padding: 6px 10px; border-radius: 999px; background: #0d1526; border: 1px solid #1b2742; color: var(--muted);
+      margin-right: 8px; margin-bottom: 8px; font-size: 13px;
+    }
+    section { background: var(--card); border: 1px solid #1b2742; border-radius: 16px; padding: 18px 18px; margin-top: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+    h2 { margin: 0 0 8px; font-size: 18px; letter-spacing: .3px; }
+    p { margin: 8px 0 0; color: #ced9f5; }
+    ul { margin: 8px 0 0 18px; color: #ced9f5; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    a.btn { display: inline-block; margin-top: 10px; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 1px solid #27406b; background: #0d1526; color: var(--text); }
+    a.btn:hover { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(106,168,255,.1); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 22px; }
+    code { background: #0d1730; padding: 2px 6px; border-radius: 6px; border: 1px solid #1c2c51; }
+  </style>  <!-- JSON-LD Person Schema for SEO -->  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aryan",
+    "description": "24-year-old AI student and tech explorer who simplifies complex topics.",
+    "jobTitle": "AI Student",
+    "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Mathematics", "Logical Reasoning", "Coding"],
+    "sameAs": [
+      "https://linkedin.com/in/YOUR-LINKEDIN",
+      "https://github.com/YOUR-GITHUB",
+      "https://x.com/YOUR-TWITTER"
+    ],
+    "url": "https://YOUR-DOMAIN-HERE/"
+  }
+  </script></head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-label="Aryan avatar">A</div>
+      <div>
+        <h1>Aryan — AI Student • Tech Explorer • Problem Solver</h1>
+        <p class="sub">24-year-old learner focused on AI, math, and clear, practical explanations.</p>
+        <div>
+          <span class="chip">AI & ML</span>
+          <span class="chip">Mathematics</span>
+          <span class="chip">Logical Puzzles</span>
+          <span class="chip">Coding</span>
+        </div>
+      </div>
+    </header><section>
+  <h2>About</h2>
+  <p>Hi, I’m Aryan. I enjoy learning new tech, building small projects, and turning complex ideas into simple, useful explanations. I’m especially interested in artificial intelligence, algorithms, and clear communication.</p>
+</section>
+
+<section class="grid">
+  <div class="card">
+    <h2>Focus & Interests</h2>
+    <ul>
+      <li>Artificial Intelligence and real‑world applications</li>
+      <li>Mathematics and logical reasoning</li>
+      <li>Coding, tools, and modern learning methods</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Skills</h2>
+    <ul>
+      <li>Problem solving and analytical thinking</li>
+      <li>Explaining complex topics clearly</li>
+      <li>Fast, curious, and consistent learner</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Highlights</h2>
+  <ul>
+    <li>Age: <strong>24</strong></li>
+    <li>Student of Artificial Intelligence</li>
+    <li>Interested in coding, math, and digital tools</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <p>Add a few quick bullets (even small ones):</p>
+  <ul>
+    <li><strong>Mini Chatbot:</strong> A simple Q&A bot explaining math steps.</li>
+    <li><strong>Note Summarizer:</strong> Tool that condenses long text into points.</li>
+    <li><strong>Puzzle Solver:</strong> Scripts for classic logic and number puzzles.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Replace the links with your real profiles. If you don’t have them yet, keep only email.</p>
+  <p>
+    <a class="btn" href="mailto:your.name@email.com">Email</a>
+    <a class="btn" href="https://linkedin.com/in/YOUR-LINKEDIN" rel="me">LinkedIn</a>
+    <a class="btn" href="https://github.com/YOUR-GITHUB" rel="me">GitHub</a>
+  </p>
+</section>
+
+<footer>
+  <p>© <span id="y"></span> Aryan • Built for clarity, not hype.</p>
+</footer>
+
+  </div>  <script>
+    // set current year in footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script></body>
+</html>
